@@ -18,3 +18,12 @@
 
 in rearct style can be adde d into html by class Name becausse class is a predefined keyword in react 
 when js function returns directly html constents called component
+
+
+
+## React component
+-any web app is build by different components
+-it is sowcial tyoe of js function tha t must retrurn html cintetb /s
+-it must be called inside angle <> 
+-must be close d </>
+-the first char must be capital letter 

@@ -1,0 +1,20 @@
+# Project Setup
+
+1.create twofolder frontend and backend 
+2.go to frontend `cd frontend`
+  -type `npm create vite@latest
+   -press `Y`if asked to install
+   -enter `.` in project name 
+   -select `React`as framework from arrow key
+   -select javascript from variant by arrow key
+   -select EsLint by arrow key
+   -select Yes and press enter
+   3.setup tailwind in react project
+   -install tailwind by npm
+
+
+
+
+
+in rearct style can be adde d into html by class Name becausse class is a predefined keyword in react 
+when js function returns directly html constents called component
